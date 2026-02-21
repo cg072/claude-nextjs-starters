@@ -36,7 +36,7 @@ export default function ExamplesPage() {
         <div className="mb-8">
           <h1 className="text-3xl font-bold mb-2">컴포넌트 예시</h1>
           <p className="text-muted-foreground">
-            shadcn/ui 컴포넌트 사용 예시를 확인필보세요.
+            shadcn/ui 컴포넌트 사용 예시를 확인필어보세요.
           </p>
         </div>
 
@@ -273,7 +273,3 @@ export default function ExamplesPage() {
     </div>
   )
 }
-
-
-
-/** 주석 */

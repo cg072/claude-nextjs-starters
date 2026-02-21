@@ -3,12 +3,7 @@ import Link from "next/link"
 import { ModeToggle } from "@/components/mode-toggle"
 import { MobileNav } from "@/components/mobile-nav"
 import { Button } from "@/components/ui/button"
-
-const navItems = [
-  { href: "/", label: "홈" },
-  { href: "/examples", label: "예제" },
-  { href: "/docs", label: "문서" },
-]
+import { NAV_LINKS } from "@/lib/constants"
 
 export function Header() {
   return (
@@ -21,7 +16,7 @@ export function Header() {
           </Link>
         </div>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium flex-1">
-          {navItems.map((item) => (
+          {NAV_LINKS.map((item) => (
             <Link
               key={item.href}
               href={item.href}

@@ -10,12 +10,7 @@ import {
   SheetContent,
   SheetTrigger,
 } from "@/components/ui/sheet"
-
-const navItems = [
-  { href: "/", label: "홈" },
-  { href: "/examples", label: "예시" },
-  { href: "/docs", label: "문서" },
-]
+import { NAV_LINKS } from "@/lib/constants"
 
 export function MobileNav() {
   const [open, setOpen] = React.useState(false)
@@ -30,7 +25,7 @@ export function MobileNav() {
       </SheetTrigger>
       <SheetContent side="left" className="w-64">
         <div className="flex flex-col gap-4 mt-8">
-          {navItems.map((item) => (
+          {NAV_LINKS.map((item) => (
             <Link
               key={item.href}
               href={item.href}
