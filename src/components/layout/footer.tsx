@@ -1,0 +1,36 @@
+import Link from "next/link"
+import { Github, Twitter } from "lucide-react"
+
+export function Footer() {
+  return (
+    <footer className="border-t bg-background">
+      <div className="container py-8">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+          <div className="text-sm text-muted-foreground">
+            © 2026 StarterKit. All rights reserved.
+          </div>
+          <div className="flex items-center gap-4">
+            <Link
+              href="https://github.com"
+              target="_blank"
+              rel="noreferrer"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+            >
+              <Github className="h-5 w-5" />
+              <span className="sr-only">GitHub</span>
+            </Link>
+            <Link
+              href="https://twitter.com"
+              target="_blank"
+              rel="noreferrer"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+            >
+              <Twitter className="h-5 w-5" />
+              <span className="sr-only">Twitter</span>
+            </Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  )
+}
